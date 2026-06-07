@@ -1,32 +1,23 @@
-# Prerequisites
-*.d
+# Ignore Visual Studio background folders
+.vs/
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Ignore Build Output Folders (This hides the .exe and .obj files)
+x64/
+x86/
+Debug/
+Release/
 
-# Precompiled Headers
-*.gch
-*.pch
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
+# Ignore compiled binaries and debugging files
 *.exe
-*.out
-*.app
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.log
+*.suo
+*.db
+
+# DO NOT ignore our library dependencies
+!lib/
+!lib/*.lib
